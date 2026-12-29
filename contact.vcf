@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:김;지현;;;
+FN;CHARSET=UTF-8:김지현
+ORG;CHARSET=UTF-8:경운대학교;간호학과
+TITLE;CHARSET=UTF-8:조교수
+EMAIL;TYPE=INTERNET:cyan1024@ikw.ac.kr
+ADR;TYPE=WORK;CHARSET=UTF-8:;;산동읍 강동로 730;구미시;경상북
+ 도;39160;대한민국
+URL:https://www.ikw.ac.kr/
+END:VCARD
